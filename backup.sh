@@ -108,3 +108,4 @@ fi
 # 6. test extract a file
 # 7. rotate/delete old backups (daily/weekly/monthly)
 # 8. clean up & exit
+#----------------------
